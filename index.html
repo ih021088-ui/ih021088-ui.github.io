@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>최인훈 포트폴리오</title>
+<meta name="description" content="수원대학교 데이터과학부 학부연구생 최인훈의 AI·데이터 사이언스 포트폴리오">
+<meta property="og:title" content="최인훈 포트폴리오">
+<meta property="og:description" content="AI·데이터 사이언스 연구와 프로젝트">
+<meta property="og:image" content="me.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: editorial event-site grid — oversized tagline hero, mono metadata, numbered sections with + accordions */
+:root{
+  --bg:#F2F1EC; --paper:#FFFFFF; --fg:#0D1528; --muted:#5B6275; --rule:#0D1528; --hair:#D6D5CE;
+  --navy:#1E3A9E; --navy-fg:#FFFFFF; --gold:#D4A537; --gold-hi:#F2C46B; --hot:#E5512A; --hot-soft:#F8E2D8;
+  --term:#0E121B; --term-fg:#E6E8EE; --term-dim:#7C8396; --term-blue:#8FB0FF; --term-yel:#F2C46B;
+  --f-display:"Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --f-body:"Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --wrap:1180px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0E1220; --paper:#161B2B; --fg:#ECEEF4; --muted:#9AA1B4; --rule:#ECEEF4; --hair:#2A3043;
+  --navy:#3456CF; --navy-fg:#FFFFFF; --hot:#FF6B45; --hot-soft:#3A2219;
+  --term:#05070C; --term-fg:#E6E8EE; --term-dim:#7C8396; --term-blue:#8FB0FF; --term-yel:#F2C46B; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0E1220; --paper:#161B2B; --fg:#ECEEF4; --muted:#9AA1B4; --rule:#ECEEF4; --hair:#2A3043;
+  --navy:#3456CF; --navy-fg:#FFFFFF; --hot:#FF6B45; --hot-soft:#3A2219;
+  --term:#05070C; --term-fg:#E6E8EE; --term-dim:#7C8396; --term-blue:#8FB0FF; --term-yel:#F2C46B; color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.65;word-break:keep-all;overflow-wrap:break-word;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.mono{font-family:var(--f-mono);letter-spacing:.02em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+
+/* header */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:1.05rem}
+.logo .mk{display:grid;place-items:center;width:30px;height:30px;background:var(--fg);color:var(--bg);font-family:var(--f-mono);font-size:.72rem;font-weight:500}
+
+/* hero */
+.hero{padding-block:22px 64px;border-bottom:1px solid var(--rule)}
+.meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 20px;font-size:.78rem;padding-bottom:16px;border-bottom:1px solid var(--rule);text-transform:uppercase}
+.hero-main{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:48px;align-items:end;padding-top:48px}
+.eyebrow{font-family:var(--f-mono);font-size:.8rem;color:var(--hot);margin:0 0 18px;letter-spacing:.06em}
+h1{font-family:var(--f-display);font-weight:900;font-size:clamp(2.1rem,5.2vw,4.5rem);line-height:1.24;letter-spacing:-.045em;margin:0}
+h1 .ln{display:block}
+h1 .inv{display:inline-block;line-height:1.08;background:var(--fg);color:var(--bg);padding:.02em .12em .04em;margin-right:.04em}
+h1 .bl{color:var(--navy)}
+.photo{margin:0;position:relative}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;border:1px solid var(--rule);background:#fff}
+.photo figcaption{display:flex;justify-content:space-between;gap:12px;margin-top:10px;font-size:.78rem}
+.photo figcaption b{font-family:var(--f-body);font-size:1rem;font-weight:900;letter-spacing:-.01em}
+.hero-sub{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start;margin-top:48px}
+.lead{font-size:clamp(1.02rem,1.6vw,1.18rem);max-width:34em;margin:0 0 26px}
+.term{background:var(--term);color:var(--term-fg);font-family:var(--f-mono);font-size:.86rem;min-width:0}
+.term .h{display:flex;align-items:center;gap:6px;padding:10px 14px;border-bottom:1px solid #ffffff1f;color:var(--term-dim);font-size:.74rem}
+.term .h i{width:9px;height:9px;border-radius:50%;background:#ffffff40}
+.term .b{padding:16px 18px;min-height:212px;white-space:pre-wrap;line-height:1.75;overflow-x:auto}
+.term .d{color:var(--term-dim)}.term .g{color:var(--term-blue)}.term .y{color:var(--term-yel)}
+.cur{display:inline-block;width:8px;height:1em;background:var(--term-fg);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+/* sections */
+section.s{padding-block:88px;border-bottom:1px solid var(--hair)}
+.sh{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;align-items:baseline;margin-bottom:36px}
+.sh .no{font-family:var(--f-display);font-weight:900;font-size:3.4rem;line-height:1;color:var(--hot);letter-spacing:-.04em}
+.sh h2{font-family:var(--f-display);font-weight:900;font-size:clamp(1.9rem,3.4vw,2.6rem);margin:0;letter-spacing:-.03em;line-height:1.2}
+.sh p{margin:6px 0 0;color:var(--muted);font-size:.94rem}
+
+/* accordion rows */
+.acc{border-top:2px solid var(--rule)}
+.it{border-bottom:1px solid var(--hair)}
+.it>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:56px minmax(0,1fr) auto 40px;gap:20px;align-items:center;padding:24px 4px}
+.it>summary::-webkit-details-marker{display:none}
+.it>summary:hover{background:var(--paper)}
+.it .i{font-family:var(--f-mono);font-size:.8rem;color:var(--hot)}
+.it .tt{font-weight:900;font-size:clamp(1.08rem,1.9vw,1.32rem);line-height:1.4;letter-spacing:-.02em;text-wrap:balance}
+.it .one{display:block;font-weight:400;font-size:.9rem;color:var(--muted);margin-top:4px;letter-spacing:0}
+.tag{display:inline-block;font-family:var(--f-mono);font-size:.72rem;padding:3px 8px;border:1px solid var(--fg);white-space:nowrap}
+.tag.live{background:var(--hot);border-color:var(--hot);color:#fff}
+.tag.done{background:var(--fg);color:var(--bg)}
+.plus{width:32px;height:32px;border:1.5px solid var(--fg);display:grid;place-items:center;font-family:var(--f-mono);font-size:1.2rem;line-height:1;transition:background .2s,color .2s}
+.plus::before{content:"+"}
+.it[open] .plus{background:var(--fg);color:var(--bg)}
+.it[open] .plus::before{content:"−"}
+.it[open]>summary{background:var(--paper)}
+.det{display:grid;grid-template-columns:56px minmax(0,1fr);gap:20px;padding:4px 4px 34px;background:var(--paper)}
+.det>div{grid-column:2;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.det h4{font-family:var(--f-mono);font-size:.74rem;font-weight:500;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px;padding-top:12px;border-top:1px solid var(--hair)}
+.det ul{margin:0;padding-left:1.1em;font-size:.94rem}
+.det li+li{margin-top:6px}
+.det p{margin:0;font-size:.94rem}
+.det .wide{grid-column:1/-1}
+.det .stack{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}
+.det .stack span{font-family:var(--f-mono);font-size:.76rem;padding:4px 9px;background:var(--bg);border:1px solid var(--hair)}
+.det strong{color:var(--navy)}
+.it[open] .det{animation:open .3s ease}
+@keyframes open{from{opacity:.0;transform:translateY(-6px)}}
+
+/* award: medal sits in the detail panel's left column */
+.medal{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#F8E3A0,var(--gold) 55%,#94701F);color:#2E2104;font-weight:900;font-size:.72rem;letter-spacing:-.03em;box-shadow:0 0 0 3px var(--paper),0 0 0 4px var(--gold)}
+.award .det .medal{grid-column:1;grid-row:1;align-self:start;margin-top:14px}
+
+/* certs & activities */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.two h3{font-family:var(--f-mono);font-size:.8rem;font-weight:500;letter-spacing:.08em;margin:0 0 6px;padding-bottom:12px;border-bottom:2px solid var(--rule);text-transform:uppercase}
+.list .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--hair)}
+.list .r b{font-weight:700;font-size:1.04rem}
+.list .r .w{font-family:var(--f-mono);font-size:.78rem;color:var(--muted);white-space:nowrap}
+
+/* footer */
+.foot{background:var(--term);color:var(--term-fg);padding-block:64px 36px}
+.foot .big{font-family:var(--f-display);font-weight:900;font-size:clamp(2.6rem,8vw,6rem);line-height:1.02;letter-spacing:-.05em}
+.foot .big .ol{color:transparent;-webkit-text-stroke:1.5px var(--term-fg)}
+.foot .row2{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:30px;font-size:.84rem;color:var(--term-dim)}
+
+@media (max-width:900px){
+  .hero-main,.hero-sub{grid-template-columns:1fr;gap:32px}
+  .hero-main{padding-top:32px}
+  .photo{max-width:260px}
+  .sh{grid-template-columns:1fr;gap:4px}
+  .two{grid-template-columns:1fr}
+  .det>div{grid-template-columns:1fr;gap:16px}
+  section.s{padding-block:60px}
+}
+@media (max-width:560px){
+  .it>summary{grid-template-columns:minmax(0,1fr) 34px;gap:12px;padding:20px 2px}
+  .it .i{grid-column:1}
+  .it .tag{justify-self:start;grid-column:1}
+  .it .plus{grid-column:2;grid-row:1/span 3;align-self:center}
+  .det{grid-template-columns:1fr;padding:4px 2px 28px}
+  .det>div{grid-column:1}
+  .medal{width:44px;height:44px;font-size:.64rem}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+
+<style>body{margin:0}img{max-width:100%}</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top"><span class="mk">CIH</span><span>최인훈</span></a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div class="meta mono"><span>수원대학교 데이터과학부 · 학부연구생</span><span>Portfolio · AI &amp; Data Science · 2026</span></div>
+  <div class="hero-main">
+    <div>
+      <p class="eyebrow">// PROFILE</p>
+      <h1>
+        <span class="ln">맡은 일에</span>
+        <span class="ln"><span class="inv">책임감</span>을 가지고</span>
+        <span class="ln"><span class="bl">빠른 실행력</span>으로</span>
+        <span class="ln">문제를 해결합니다.</span>
+      </h1>
+    </div>
+    <figure class="photo">
+      <img src="me.jpg" alt="최인훈 증명사진" width="720" height="962">
+      <figcaption><b>최인훈</b><span class="mono">데이터과학부 · 학부연구생</span></figcaption>
+    </figure>
+  </div>
+  <div class="hero-sub">
+    <div>
+      <p class="lead">1학년 학점은 1학기 3.2, 2학기 2.9였습니다. 군 복학 후, 전공 수업에서 코딩과 딥러닝 이론을 배우며 AI 모델이 어떻게 학습하는지 그 원리를 이해하는 데 흥미를 느꼈고, 그때부터 공부에 몰두해 2학년 1학기 4.45, 2학기 4.5, 3학년 1학기 4.5를 받았습니다. 지금도 높은 학점과 석차를 유지하며 학부연구생으로 교수님과 여러 연구를 진행하고 있습니다. 과실 분할 연구로 한국정보과학회에 논문 2편을 등록했고, 지금은 RNA-seq 데이터셋 구축 연구를 이어가고 있습니다.</p>
+    </div>
+    <div class="term" aria-label="프로필 요약">
+      <div class="h"><i></i><i></i><i></i><span style="margin-left:8px">inhun — whoami</span></div>
+      <div class="b" id="term"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="s" id="research"><div class="wrap">
+  <div class="sh"><div class="no">01</div><div><h2>연구</h2><p>+ 를 누르면 문제, 맡은 일, 결과를 볼 수 있습니다.</p></div></div>
+  <div class="acc">
+
+    <details class="it">
+      <summary>
+        <span class="i">R-01</span>
+        <span class="tt">애기장대 환경 스트레스 RNA-seq 데이터셋 구축 및 ML 분석<span class="one">공개 데이터 수집·정제, 연구 단위 교차검증 및 데이터 누수 점검</span></span>
+        <span class="tag live">진행 중</span>
+        <span class="plus" aria-hidden="true"></span>
+      </summary>
+      <div class="det"><div>
+        <div><h4>문제</h4><p>공개 저장소의 RNA-seq 데이터는 연구마다 실험 조건과 처리 방식이 달라, 그대로 합쳐 학습하면 모델이 스트레스 반응이 아니라 연구별 차이를 학습할 위험이 있습니다.</p></div>
+        <div><h4>맡은 일</h4><ul><li>환경 스트레스 관련 공개 데이터 수집과 메타데이터 정제</li><li>같은 연구의 샘플이 학습·평가에 나뉘지 않도록 연구 단위 교차검증 설계</li><li>데이터 누수 지점 점검</li></ul></div>
+        <div><h4>현황</h4><p>데이터셋 구축과 분석을 진행하고 있습니다. 결과는 정리되는 대로 추가할 예정입니다.</p></div>
+        <div class="stack"><span>RNA-seq</span><span>Data Curation</span><span>Grouped CV</span><span>Leakage Check</span><span>Python</span></div>
+      </div></div>
+    </details>
+
+    <details class="it">
+      <summary>
+        <span class="i">R-02</span>
+        <span class="tt">딥러닝 과실 영역 분할에서 복합 손실 함수의 효과<span class="one">과실 3종 × 모델 3종 × 손실 함수 10종, 5겹 교차검증 450회 학습과 통계 검정</span></span>
+        <span class="tag done">제1저자</span>
+        <span class="plus" aria-hidden="true"></span>
+      </summary>
+      <div class="det"><div>
+        <div><h4>문제</h4><p>과실 분할 연구는 주로 모델 구조와 데이터셋에 집중하고 손실 함수는 하나로 고정해 왔습니다. 손실 함수 비교는 의료 영상에서만 이루어져, 과실에 맞는 손실을 고를 근거가 부족했습니다.</p></div>
+        <div><h4>맡은 일</h4><ul><li>블루베리·복숭아·포도 데이터에서 중복·라벨 문제 이미지를 걸러내고, 같은 장면의 사진을 묶어 같은 겹에 배정해 <strong>평가 누수 차단</strong></li><li>단일 손실 4종(IoU·Dice·BCE·Focal)과 1:1 복합 손실 6종을 모델 3종에 같은 조건으로 적용, <strong>총 450회 학습</strong></li><li>Friedman·Nemenyi, Wilcoxon 검정과 Kendall 순위 일치도로 손실 간 차이 분석</li></ul></div>
+        <div><h4>결과</h4><ul><li>과실·모델 9개 조합 <strong>모두</strong>에서 복합 손실군의 평균 Dice가 단일 손실군보다 높음 (약 0.01, p&lt;0.01)</li><li><strong>IoU+BCE</strong>가 평균 Dice 0.908, 순위 점수 17/27점으로 1위</li><li>과실마다 1위 손실이 달라, "결합 손실을 먼저 후보로 두고 검증 세트에서 고른다"는 선택 기준 제시</li><li>한국정보과학회 논문 등록 (제1저자)</li></ul></div>
+        <div class="stack"><span>Semantic Segmentation</span><span>IoU · Dice · BCE · Focal</span><span>Compound Loss</span><span>5-fold CV</span><span>Friedman · Nemenyi</span><span>Wilcoxon</span><span>PyTorch</span></div>
+      </div></div>
+    </details>
+
+    <details class="it">
+      <summary>
+        <span class="i">R-03</span>
+        <span class="tt">스마트 농업을 위한 밀집 블루베리 분할 모델의 백본–헤더 조합 벤치마크<span class="one">백본과 헤더 조합별 분할 성능 비교 및 분석</span></span>
+        <span class="tag done">논문 등록</span>
+        <span class="plus" aria-hidden="true"></span>
+      </summary>
+      <div class="det"><div>
+        <div><h4>문제</h4><p>블루베리는 작고 빽빽하게 붙어 자라 가림과 군집 중첩이 심합니다. COCO나 Cityscapes에서 검증된 모델이 이런 농업 영상에서도 잘 동작하는지는 체계적으로 비교된 적이 없었습니다.</p></div>
+        <div><h4>맡은 일</h4><ul><li>AgriVision DB-1 (1,195장, 블루베리 약 51,000개)에서 백본 5종 × 헤더 5종, <strong>25개 조합</strong>을 같은 조건으로 학습·평가</li><li>학습 70 / 검증 10 / 테스트 20 분할로 5회 반복, 회차별 분할을 모든 조합에 동일 적용</li><li>최우수 모델 기준 대응표본 t-검정(p&lt;0.05)으로 유의성 검증</li></ul></div>
+        <div><h4>결과</h4><ul><li><strong>CCASeg + UniFormer-Small</strong>이 IoU·Dice·정밀도 1위</li><li>재현율은 LightHam + MiT-B2가 1위</li><li>오검출을 줄여야 하는 정량 분석과 누락을 줄여야 하는 자동 수확에 맞는 조합이 다르다는 설계 지침 제시</li><li>한국컴퓨터종합학술대회(KCC 2026) 논문 등록 (제2저자)</li></ul></div>
+        <div class="stack"><span>ResNet</span><span>Swin</span><span>MiT</span><span>PVTv2</span><span>UniFormer</span><span>FCN</span><span>FPN</span><span>Mask2Former</span><span>LightHam</span><span>CCASeg</span><span>IoU · Dice</span><span>Paired t-test</span></div>
+      </div></div>
+    </details>
+
+  </div>
+</div></section>
+
+<section class="s" id="project"><div class="wrap">
+  <div class="sh"><div class="no">02</div><div><h2>프로젝트 &amp; 경험</h2><p>직접 팀을 이끈 프로젝트와, 운영을 맡아 다른 팀을 도운 경험입니다.</p></div></div>
+  <div class="acc">
+    <details class="it award">
+      <summary>
+        <span class="i">P-01</span>
+        <span class="tt">재차인원 데이터 기반 7790번 버스 정류장별 대기인원 예측 서비스<span class="one">교내 주요 서울행 광역버스 이용 문제를 데이터로 해결</span></span>
+        <span class="tag done">최우수상</span>
+        <span class="plus" aria-hidden="true"></span>
+      </summary>
+      <div class="det"><span class="medal" aria-hidden="true">최우수</span><div>
+        <div><h4>개요</h4><p>7790은 수원대와 사당역을 잇는 유일한 직행 버스로, 하루 평균 약 536명이 이용합니다. 도착 시간과 잔여석은 알 수 있어도 정류장에 몇 명이 기다리는지는 알 수 없어, 이를 예측하고 이번 버스에 탈 수 있는지 알려 주는 웹 서비스를 만들었습니다.</p></div>
+        <div><h4>맡은 일</h4><ul><li>조장으로 5인 팀(Team Crack)의 일정과 역할 분담 관리</li><li>재차인원 127일치를 정류장 간 차이로 <strong>승차 인원 역산</strong>, 학사일정·탑승 이력·날씨 피처 17개 구성</li><li>정류장별 RandomForest 5개와, 만석으로 못 탄 인원을 반영하는 보정 배율 설계</li><li>실시간 잔여석(경기도 GBIS)으로 이번 버스 탑승 가능 인원과 다음 버스로 넘어갈 인원 계산</li></ul></div>
+        <div><h4>결과</h4><ul><li><strong>2026 AI 바이브코딩 해커톤 최우수상</strong> (교내 공모전)</li><li>테스트 10일 기준 정류장별 MAE <strong>2.7~9.3명</strong> (하교 정류장 약 6명)</li><li>테스트 기간 대부분이 모델이 처음 보는 중간고사 기간이었고, 재차인원이 시간대별 최댓값이라 생기는 오차를 확인. 모델보다 <strong>데이터 수집 구조</strong>를 먼저 점검해야 한다는 점을 배웠습니다</li></ul></div>
+        <div class="stack"><span>조장 (Team Leader)</span><span>RandomForest</span><span>Feature Engineering</span><span>Censored Data 보정</span><span>GBIS · 기상청 API</span><span>웹 서비스</span></div>
+      </div></div>
+    </details>
+    <details class="it">
+      <summary>
+        <span class="i">E-01</span>
+        <span class="tt">AI 해커톤·챌린지 학생조교<span class="one">2026 AI 바이브코딩 해커톤 · AI 화성 챌린지 · AI챌린저 동아리 · 누적 참가자 230명</span></span>
+        <span class="tag done">3회</span>
+        <span class="plus" aria-hidden="true"></span>
+      </summary>
+      <div class="det"><div>
+        <div><h4>2026.04.23 – 2026.05.26</h4><p><b>2026 AI 바이브코딩 해커톤</b></p><p>참가자 120명</p></div>
+        <div><h4>2026.08.05 – 2026.09.17</h4><p><b>수원대학교 AI 화성 챌린지</b></p><p>참가자 50명</p></div>
+        <div><h4>2026.10.15 – 진행 중</h4><p><b>AI챌린저 동아리</b></p><p>참가자 60명</p></div>
+        <div class="wide"><h4>맡은 일 · 3회 공통</h4><ul><li><strong>실습 서버 구축 / 제출 사이트 UI 디자인 및 구현</strong>: JupyterHub 기반 공용 실습 환경 준비(회차별 50~120명), 바이브코딩으로 결과물 제출 사이트 UI 디자인 및 구현</li><li><strong>바이브코딩 시연</strong>: 바이브코딩으로 간단한 웹을 만들고 배포하기까지의 과정을 직접 시연</li><li><strong>실습 지원</strong>: 실습 중 막히는 부분이나 환경 문제를 메신저로 문의받아 해결</li></ul></div>
+        <div class="stack"><span>JupyterHub</span><span>서버 구축</span><span>UI 디자인</span><span>바이브코딩</span><span>웹 배포</span><span>시연</span><span>실습 문의 대응</span></div>
+      </div></div>
+    </details>
+  </div>
+</div></section>
+
+<section class="s" id="activity"><div class="wrap">
+  <div class="sh"><div class="no">03</div><div><h2>그 외</h2><p>자격증과 꾸준히 이어 온 활동입니다.</p></div></div>
+  <div class="two">
+    <div class="list">
+      <h3>Certifications</h3>
+      <div class="r"><b>ADsP</b><span class="w">데이터분석 준전문가</span></div>
+      <div class="r"><b>KT AICE Associate</b><span class="w">AI 활용 역량</span></div>
+    </div>
+    <div class="list">
+      <h3>Activities</h3>
+      <div class="r"><b>수원대학교 학부연구생</b><span class="w">2025.12 – 현재 · 1년째</span></div>
+      <div class="r"><b>학과 풋살 동아리 회장</b><span class="w">리미트</span></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <div class="big">최인훈<br><span class="ol">PORTFOLIO</span></div>
+  <div class="row2"><span>수원대학교 데이터과학부 · AI &amp; Data Science</span><span class="mono">2026</span></div>
+</div></footer>
+
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const L=[["d","$ whoami"],["g","name      최인훈"],["","role      학부연구생 @ 수원대 데이터과학부"],["","focus     ML · DL · 데이터 정제"],["y","now       RNA-seq 데이터셋 구축 (진행 중)"],["","gpa       3.2 · 2.9 → 4.45 · 4.5 · 4.5"],["","paper     한국정보과학회 2편 등록"],["d","# 맡은 일은 끝까지"],["d","$ "]];
+const T=document.getElementById('term');
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const line=(c,s,n)=>'<span class="'+c+'">'+esc(s.slice(0,n))+'</span>';
+if(RM){T.innerHTML=L.map(a=>line(a[0],a[1],1e3)).join('\n')}
+else{let li=0,ci=0,out='';(function step(){if(li>=L.length){T.innerHTML=out+'<span class="cur"></span>';return}const a=L[li];ci++;T.innerHTML=out+line(a[0],a[1],ci)+'<span class="cur"></span>';if(ci>=a[1].length){out+=line(a[0],a[1],1e3)+'\n';li++;ci=0;setTimeout(step,180)}else setTimeout(step,18)})()}
+
+</script>
+</body>
+</html>
