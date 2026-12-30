@@ -25,13 +25,14 @@ ul{margin:4px 0 0;padding-left:1.15em}li{margin:2px 0}
 @media(max-width:560px){main{padding-top:32px}.e{grid-template-columns:1fr}.k{grid-template-columns:1fr;gap:0}.k dd{margin-bottom:8px}}
 @page{size:A4;margin:14mm 16mm}
 @media print{body{font-size:10pt;line-height:1.42}main{max-width:none;padding:0}h1{font-size:19pt}h2{font-size:11.5pt;margin:14px 0 7px;break-after:avoid}.e{margin-bottom:8px;break-inside:avoid}.s{margin-bottom:3px}.pdf{display:none!important}section{break-inside:avoid}a{color:#1a1a1a}}
+.l{display:flex;gap:16px;margin-top:4px}
 .top{display:flex;gap:28px;align-items:center}
 .top img{width:132px;height:auto;flex:none}
 .f{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:0 28px;align-items:start;margin:0 0 24px}
 .f .e{margin:0}
 .f>img{width:250px;height:auto;margin-top:5px;border:1px solid #ddd}
 @media(max-width:640px){.top{gap:18px}.top img{width:96px}.f{grid-template-columns:1fr}.f>img{width:100%;max-width:420px;margin:10px 0 0}}
-@media print{.top{gap:16pt}.top img{width:70pt}.f{display:block;margin:0 0 8px}.f>img{display:none}}
+@media print{.l{display:none}.top{gap:16pt}.top img{width:70pt}.f{display:block;margin:0 0 8px}.f>img{display:none}}
 </style>
 </head>
 <body>
@@ -54,11 +55,13 @@ ul{margin:4px 0 0;padding-left:1.15em}li{margin:2px 0}
 <ul><li>GPA 4.02 / 4.5</li><li>A+ in all 15 letter-graded major courses taken after military service, including Machine Learning 1–2, Deep Learning 1–2, Linear Algebra, Regression Analysis and Data Structures</li></ul></div>
 
 <h2>Publications</h2>
-<div class="f"><div class="e"><b>Effectiveness of Compound Loss Functions for Deep Learning-Based Fruit Segmentation</b><span class="d">2026</span>
-<div><b>Inhun Choi</b>, Dongsin Kwak, Hongryul Ahn. Korea Software Congress (KSC) 2026. In Korean.</div></div>
+<div class="f"><div class="e"><b><a href="files/ksc2026_paper.pdf">Effectiveness of Compound Loss Functions for Deep Learning-Based Fruit Segmentation</a></b><span class="d">2026</span>
+<div><b>Inhun Choi</b>, Dongsin Kwak, Hongryul Ahn. Korea Software Congress (KSC) 2026. In Korean.</div>
+<div class="l"><a href="files/ksc2026_paper.pdf">Paper</a><a href="https://github.com/ih021088-ui/fruit-seg-loss-benchmark">Code</a></div></div>
 <img src="img/fruit.jpg" alt="Blueberry, peach and grape images with fruit regions marked"></div>
-<div class="f"><div class="e"><b>Benchmarking Backbone–Head Combinations for Dense Blueberry Segmentation in Smart Agriculture</b><span class="d">2026</span>
-<div>Jaehun Yun, <b>Inhun Choi</b>, Seongmoon Park, Hongryul Ahn. Korea Computer Congress (KCC) 2026, pp. 2267–2269. In Korean. <a href="https://github.com/ih021088-ui/blueberry-seg-benchmark">Code</a></div></div>
+<div class="f"><div class="e"><b><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929963">Benchmarking Backbone–Head Combinations for Dense Blueberry Segmentation in Smart Agriculture</a></b><span class="d">2026</span>
+<div>Jaehun Yun, <b>Inhun Choi</b>, Seongmoon Park, Hongryul Ahn. Korea Computer Congress (KCC) 2026, pp. 2267–2269. In Korean.</div>
+<div class="l"><a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929963">Paper</a><a href="https://github.com/ih021088-ui/blueberry-seg-benchmark">Code</a></div></div>
 <img src="img/blueberry.jpg" alt="Blueberry image and its segmentation mask"></div>
 
 <h2>Research Experience</h2>
@@ -71,13 +74,14 @@ ul{margin:4px 0 0;padding-left:1.15em}li{margin:2px 0}
 </ul></div>
 
 <h2>Project</h2>
-<div class="f"><div class="e"><b>Bus Stop Waiting Passenger Prediction, Route 7790</b><span class="d">2026</span>
+<div class="f"><div class="e"><b><a href="files/bus7790_slides.pdf">Bus Stop Waiting Passenger Prediction, Route 7790</a></b><span class="d">2026</span>
 <div>Team leader (5 members), 2026 AI Vibe Coding Hackathon</div>
 <ul>
 <li>Built a web service that predicts how many people are waiting at each stop and whether they can board the next bus</li>
 <li>Estimated boardings from 127 days of onboard passenger counts and trained a random forest for each of 5 stops (test MAE 2.7–9.3 people)</li>
 <li>Found that passengers left behind by full buses were missing from the data, and added a correction for them</li>
-</ul></div>
+</ul>
+<div class="l"><a href="files/bus7790_slides.pdf">Slides</a><a href="https://github.com/ih021088-ui/bus-stop">Code</a></div></div>
 <img src="img/bus.jpg" alt="Map screen of the Route 7790 web service"></div>
 
 <section>
